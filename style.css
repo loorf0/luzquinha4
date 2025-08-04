@@ -1,0 +1,62 @@
+/* style.css */
+
+:root {
+  --cor-primaria: #8B0000;
+  --cor-secundaria: #D45F00;
+  --cor-texto-principal: #4A2C2A; 
+  --cor-fundo-claro: #FDF5E6; 
+  --cor-fundo-cards: #ffffff; 
+  --cor-texto-claro: #ffffff;
+  --cor-texto-slogan: #FFDAB9;
+  --cor-cinza-fumaça: #888888; 
+
+  --espacamento-padrao: 20px;
+  --espacamento-grande: 30px;
+  --borda-arredondada-pequena: 6px;
+  --borda-arredondada-media: 10px;
+  --transicao-suave: 0.3s ease;
+}
+
+body {
+  text-align: center;
+  background-color: #FFDAB9;
+  margin: 0%;
+  line-height:1.6;
+}
+
+body p {
+  text-align: justify;
+  background-color:var(--cor-texto-slogan);
+  color: var(--cor-secundaria);
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+}
+
+body h1 {
+  background-color: var(--cor-texto-principal);
+  color: var(--cor-texto-claro);
+  font-size: 3.2em;
+  margin: 0;
+  padding: 10px;
+}
+
+body h2 {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+a {
+  outline: none; 
+  text-decoration: none; 
+}
+
+footer {
+  background-color: #333333;
+  color: var(--cor-fundo-claro);
+  text-align: center;
+  font-size: 1.9em;
+  padding: var(--espacamento-padrao) 0;
+  margin: 50;
+  padding: 15px;
+  text-align: center;
+  margin-top: 590px;
+}

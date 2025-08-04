@@ -1,0 +1,233 @@
+/* suporte.css */
+/* Estilos globais e reset básico (Mantenha o que já tinha) */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #9aa0a7;
+    color: #333;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+h1 {
+    color: #a00;
+    font-size: 2.8em;
+    margin-bottom: 10px;
+    text-align: center;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+body > p {
+    font-size: 1.1em;
+    margin-bottom: 40px;
+    text-align: center;
+    max-width: 600px;
+}
+
+h2 {
+    color: #ff8c00;
+    font-size: 2em;
+    margin-top: 30px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.contact-info p {
+    font-size: 1.1em;
+    margin-bottom: 10px;
+    background-color: #fff;
+    padding: 12px 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    max-width: 400px;
+    width: 100%;
+    text-align: left;
+    box-sizing: border-box;
+}
+
+.contact-info p b {
+    color: #a00;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 10px;
+    max-width: 400px;
+    width: 100%;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    box-sizing: border-box;
+    text-align: left;
+}
+
+ul li {
+    font-size: 1.1em;
+    padding: 12px 20px;
+    border-bottom: 1px solid #eee;
+}
+
+ul li:last-child {
+    border-bottom: none;
+}
+
+.contact-info-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    width: 90%;
+    max-width: 500px;
+    margin-top: 20px;
+}
+
+p a {
+    color: #717375;
+    text-decoration: none;
+}
+
+p a:hover {
+    text-decoration: underline;
+}
+
+/* --- Novos estilos para as opções de contato --- */
+
+.contact-options {
+    width: 90%;
+    max-width: 600px; /* Largura máxima para a nova seção */
+    margin-top: 50px; /* Espaço para separar das infos de cima */
+    text-align: center;
+    background-color: #fff;
+    padding: 500px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15); /* Sombra mais pronunciada */
+}
+
+.contact-options h2 {
+    margin-bottom: 30px; /* Espaço abaixo do novo título */
+    color: #a00; /* Mesma cor dos títulos principais */
+}
+
+/* Estilos para os botões de contato (WhatsApp e E-mail) */
+.btn-contact {
+    display: inline-block; /* Permite que fiquem lado a lado se houver espaço */
+    padding: 15px 25px;
+    margin: 10px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1em;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.btn-contact:hover {
+    transform: translateY(-2px); /* Efeito de "subir" ao passar o mouse */
+}
+
+.btn-contact.whatsapp {
+    background-color: #25D366; /* Verde WhatsApp */
+    color: rgb(56, 6, 6);
+}
+
+.btn-contact.whatsapp:hover {
+    background-color: #1DA851;
+}
+
+.btn-contact.email {
+    background-color: #007bff; /* Azul padrão para e-mail */
+    color: white;
+}
+
+.btn-contact.email:hover {
+    background-color: #0056b3;
+}
+
+/* Estilos para o formulário de contato */
+.contact-form {
+    margin-top: 30px;
+    text-align: left; /* Alinha o texto das labels à esquerda */
+}
+
+.contact-form h3 {
+    color: #ff8c00; /* Cor laranja para o subtítulo do formulário */
+    margin-bottom: 20px;
+    text-align: center;
+    font-size: 1.5em;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block; /* Cada label em uma nova linha */
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #555;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group textarea {
+    width: calc(100% - 20px); /* Ocupa a largura total menos o padding */
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1em;
+    box-sizing: border-box; /* Inclui padding e borda na largura total */
+}
+
+.form-group textarea {
+    resize: vertical; /* Permite redimensionar verticalmente */
+}
+
+.btn-contact.submit {
+    background-color: #a00; /* Vermelho da hamburgueria para o botão de enviar */
+    color: rgb(11, 104, 121);
+    width: 100%; /* Ocupa a largura total do formulário */
+    padding: 12px 20px;
+    border: none;
+    cursor: pointer;
+    font-size: 1.2em;
+    margin-top: 20px;
+}
+
+.btn-contact.submit:hover {
+    background-color: #800;
+}
+
+/* Responsividade básica (Mantenha o que já tinha e adicione para as novas seções) */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 2.2em;
+    }
+
+    h2 {
+        font-size: 1.8em;
+    }
+
+    .contact-info p, ul li {
+        font-size: 1em;
+        padding: 10px 15px;
+    }
+
+    .btn-contact {
+        display: block; /* Botões ficam um abaixo do outro em telas pequenas */
+        width: calc(100% - 20px); /* Ajusta a largura para mobile */
+        margin: 10px auto; /* Centraliza */
+    }
+
+    .contact-options {
+        padding: 20px;
+    }
+
+    .contact-form h3 {
+        font-size: 1.3em;
+    }
+}
